@@ -414,6 +414,15 @@ export function Navbar() {
                 </Button>
               </motion.div>
             ))}
+            <Button
+              variant="ghost"
+              className="ml-1 rounded-full bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
+              onClick={() => {
+                window.location.href = "https://cms-vagariouss.netlify.app/";
+              }}
+            >
+              Login
+            </Button>
           </div>
         </div>
 
@@ -565,6 +574,16 @@ export function Navbar() {
                       </Button>
                     </motion.div>
                   ))}
+                  <Button
+                    variant="ghost"
+                    className="rounded-full bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
+                    onClick={() => {
+                      window.location.href = "https://cms-vagariouss.netlify.app/";
+                      setIsOpen(false);
+                    }}
+                  >
+                    Login
+                  </Button>
                 </div>
                 
                 {/* Contact Info (Commented Out as original) */}
